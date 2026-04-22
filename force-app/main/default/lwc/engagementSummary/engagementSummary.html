@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Engagement Summary">
+
+        <div class="slds-p-around_small">
+            <p>Opportunity Amount: {amount}</p>
+            <p>Completed Tasks: {completedTasks}</p>
+            <p>Upcoming Events: {upcomingEvents}</p>
+        </div>
+
+        <div class="slds-p-around_small">
+            <lightning-button
+                label="Quick Follow-Up Call"
+                onclick={handleClick}>
+            </lightning-button>
+        </div>
+
+    </lightning-card>
+</template>
